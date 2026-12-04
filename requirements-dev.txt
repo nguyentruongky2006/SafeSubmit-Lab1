@@ -1,0 +1,7 @@
+# Công cụ cho các lab (cài khi cần): kiểm thử, SAST, quản lý phụ thuộc
+pytest
+hypothesis
+bandit
+ruff
+pip-audit
+pip-tools

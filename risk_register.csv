@@ -1,0 +1,11 @@
+ma,rui_ro,p,t,hang,chu_tri,lab_du_kien
+R01,Ke tan cong dang nhap khong can mat khau va sua diem toan lop (SQL Injection),3,3,Cao,Thanh vien A,Lab 4
+R02,Sinh vien xem trom bai nop va diem cua ban khac (IDOR),3,2,Cao,Thanh vien B,Lab 5
+R03,Nhap tep sao luu doc hai chay ma tuy y tren may chu (RCE),1,3,Cao,Thanh vien C,Lab 7
+R04,Tai len tep chua ma doc hoac ghi de tep he thong (Path Traversal),2,3,Cao,Thanh vien B,Lab 6
+R05,Lo mat khau nguoi dung dang van ban ro khi co so du lieu bi ro ri,2,3,Cao,Thanh vien A,Lab 4
+R06,Gia mao phien dang nhap giang vien de tu dong cham diem (CSRF),2,3,Cao,Thanh vien B,Lab 5
+R07,Chen ma JavaScript doc hai danh cap cookie phien lam viec (XSS),2,2,Trung binh,Thanh vien A,Lab 3
+R08,Bang diem xuat ra bi chen cong thuc doc hai (CSV Injection),2,2,Trung binh,Thanh vien C,Lab 7
+R09,Nhap diem ngoai pham vi cho phep lam sai lech ket qua hoc phan,2,2,Trung binh,Thanh vien A,Lab 3
+R10,Nhat ky kiem toan bi xoa hoac khong ghi nhan hanh vi sua diem trai phep,1,2,Thap,Thanh vien C,Lab 8
